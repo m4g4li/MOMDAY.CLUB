@@ -12,11 +12,12 @@ window.addEventListener('load', () => {
   }
 });
 
-
 let navbar = document.querySelector('.navbar');
+let menuBtn = document.querySelector('#menu-btn');
 
-document.querySelector('#menu-btn').onclick = () => {
+menuBtn.onclick = () => {
   navbar.classList.toggle('active');
+  menuBtn.classList.toggle('fa-times'); // 👈 aquí está el toggle del ícono
 }
 
 document.querySelector('#logo-link').addEventListener('click', function () {
@@ -27,4 +28,5 @@ document.querySelector('#logo-link').addEventListener('click', function () {
 
   // Opcional: cerrar el menú si está abierto en móviles
   navbar.classList.remove('active');
+  menuBtn.classList.remove('fa-times'); // 👈 cerrar también el ícono si estaba en X
 });
